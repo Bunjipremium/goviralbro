@@ -1,0 +1,6 @@
+interface:
+  display_name: "Viral Remix"
+  short_description: "Internationale TikToks auf Deutsch neu inszenieren"
+  default_prompt: "Nutze $viral-remix, wähle automatisch den stärksten aktuellen TikTok-Treffer und produziere eine deutsche Version."
+policy:
+  allow_implicit_invocation: true

@@ -18,8 +18,30 @@
 
 <br/>
 
+## Viral Remix für TikTok
+
+[Anleitung und Einrichtung](skills/viral-remix/README.md) · [Beispiel Limette](skills/viral-remix/examples/Limette.mp4) · [Beispiel Grapefruit](skills/viral-remix/examples/Grapefruit.mp4)
+
 ```bash
-git clone https://github.com/charlesdove977/goviralbro.git && cd goviralbro && bash scripts/init-viral-command.sh
+git clone -b feature/viral-remix-rea-video https://github.com/Bunjipremium/goviralbro.git
+cd goviralbro
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r skills/viral-remix/requirements.txt
+```
+
+Starte Codex im Projekt. Mit einer lokalen Datei kannst du sofort loslegen.
+
+> $viral-remix Analysiere mein-video.mp4, speichere den Stil als „studio“ und produziere eine neue deutsche Version über Eiskaffee.
+
+Der Skill nutzt [rea-video](https://github.com/JuneYaooo/rea-video), FFmpeg und den Agenten. Für den automatischen Vergleich internationaler TikTok-Tagescharts die [Trendquelle konfigurieren](skills/viral-remix/README.md#trendquellen-und-kosten). Die bisherigen Funktionen von GO VIRAL BRO folgen unten.
+
+---
+
+## GO VIRAL BRO setup
+
+```bash
+bash scripts/init-viral-command.sh
 ```
 
 <p align="center">Works on Mac, Windows (WSL), and Linux.</p>

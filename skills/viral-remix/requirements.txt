@@ -1,0 +1,6 @@
+rea-video @ git+https://github.com/JuneYaooo/rea-video.git@79840bd201216ffa040a9ac93d4eaf1a0cda0266
+yt-dlp>=2025.10.22
+python-dotenv>=1
+Pillow>=10
+numpy>=1.24
+fal-client==0.14.1

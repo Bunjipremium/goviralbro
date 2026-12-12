@@ -58,3 +58,6 @@ scripts/client_secret.json
 # IDE
 .vscode/
 .idea/
+
+# Private references, style profiles, provider jobs and renders
+data/viral-remix/

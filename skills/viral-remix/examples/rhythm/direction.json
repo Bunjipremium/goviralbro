@@ -1,0 +1,8 @@
+{
+  "hook": "Zeige in der ersten Sekunde das stärkste Motiv groß und in Bewegung. Stelle in vier Wörtern eine Frage, die das Schlussbild beantwortet.",
+  "visuals": "Animiertes Hochformat-Poster auf fein gekörntem Papier. Warmer cremefarbener Hintergrund, tiefes Grün oder Bordeaux als Kontrast und eine leuchtende Akzentfarbe aus dem Hauptmotiv. Zwischen hellen und dunklen Flächen hart schneiden. Oben eine kleine Rubrik mit Szenennummer, darunter eine große fette Versalzeile. In der Mitte eine selbst gezeichnete Illustration mit feinem Bodenschatten. Zeige die Handlung durch Bewegung einzelner Teile. Unten eine durchlaufende Fortschrittslinie. Neue Themen erhalten eigene Formen, Verben und Farben.",
+  "roles": ["Ergebnis andeuten", "Hauptmotiv", "Vorbereitung", "Erste Aktion", "Detailmotiv", "Detail in Bewegung", "Drittes Element", "Zusammenführen", "Veränderung", "Hauptaktion in Echtzeit", "Letzte Bewegung", "Ergebnis ausarbeiten", "Kurzer Akzent", "Ergebnis zeigen"],
+  "sound": "108 BPM, kurze Bassimpulse und helle Töne bei jedem Schnitt. Keine Stimmen nötig.",
+  "loop": "Letztes Bild zeigt das Ergebnis mit dem Hauptmotiv aus Einstellung eins. Direkter Schnitt zurück zum Auftakt.",
+  "captions": {"position": 0.69, "color": "#ffffff", "size": 72}
+}
